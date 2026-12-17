@@ -1,0 +1,2 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+use auth cli sonnet 5.5 not api
